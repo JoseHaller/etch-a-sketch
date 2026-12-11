@@ -7,8 +7,13 @@ function createGrid(size) {
         divSquare.classList.add("square");
         divSquare.style.width = `${squareSize}%`;
         divSquare.style.height = `${squareSize}%`;
-        container.appendChild(divSquare)
+        container.appendChild(divSquare);
+        divSquare.addEventListener("mouseenter", () => {
+        divSquare.style.backgroundColor = "black";
+        });
+
     }
+
 }
 
 createGrid(16)
